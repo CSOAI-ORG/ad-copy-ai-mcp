@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "ad-copy-ai-mcp"
-version = "1.0.13"
+version = "1.0.14"
 readme = "README.md"
 description = "Ad Copy Ai tools for AI agents. Capabilities: generate ad copy, generate variants, create campaign. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["auth_middleware.py", "server.py"]
 
 [project.scripts]
-ad-copy-ai-mcp = "server:main"
-ad_copy_ai_mcp = "server:main"
+ad-copy-ai-mcp = "ad_copy_ai_mcp.server:main"
+ad_copy_ai_mcp = "ad_copy_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["ad_copy_ai_mcp"]

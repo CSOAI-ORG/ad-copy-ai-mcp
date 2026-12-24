@@ -13,7 +13,7 @@ import random
 import sys, os
 
 try:
-    from auth_middleware import check_access
+    from .auth_middleware import check_access
 except ImportError:
     def check_access(api_key: str = "") -> tuple:
         return (True, "Open access", "community")
