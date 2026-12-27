@@ -9,7 +9,7 @@ description = "Ad Copy Ai tools for AI agents. Capabilities: generate ad copy, g
 license = {file = "LICENSE"}
 requires-python = ">=3.10"
 authors = [{name = "MEOK AI Labs", email = "nicholas@meok.ai"}]
-dependencies = ["mcp>=1.0.0"]
+dependencies = ["mcp>=1.0.0,<2"]
 keywords = ["mcp", "ai", "meok", "copy"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -21,8 +21,7 @@ classifiers = [
 Homepage = "https://meok.ai"
 Repository = "https://github.com/CSOAI-ORG/ad-copy-ai-mcp"
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["auth_middleware.py", "server.py"]
+packages = ["ad_copy_ai_mcp"]
 
 [project.scripts]
 ad-copy-ai-mcp = "ad_copy_ai_mcp.server:main"
